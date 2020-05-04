@@ -4,16 +4,11 @@
 
 > // ws 示例
 xxxxx.com;10550;16;ws;;path=/xxxxx|host=oxxxx.com \
-
 // ws + tls (Caddy 提供)\
 xxxxx.com;0;16;tls;ws;path=/xxxxx|host=oxxxx.com|inside_port=10550\
 xxxxx.com;;16;tls;ws;path=/xxxxx|host=oxxxx.com|inside_port=10550\
-
-
-
 // nat🐔 ws 示例\
 xxxxx.com;11120;16;ws;;path=/xxxxx|host=oxxxx.com\
-
 // nat🐔 ws + tls (Caddy 提供)\
 xxxxx.com;0;16;tls;ws;path=/xxxxx|host=oxxxx.com|inside_port=10550|outside_port=11120\
 xxxxx.com;;16;tls;ws;path=/xxxxx|host=oxxxx.com|inside_port=10550|outside_port=11120\
