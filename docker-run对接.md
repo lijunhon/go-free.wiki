@@ -4,7 +4,7 @@
 -e MYSQLDBNAME=demo_dbname -e MYSQLUSR=demo_user -e MYSQLPASSWD=demo_dbpassword -e MYSQLPORT=3306 \\ \
 --log-opt max-size=10m --log-opt max-file=5 \\ \
 --network=host --restart=always \\ \
-leedog/sci-v2:go-free> 
+leedog/sci-v2:go-free
 
 数据库对接将usermysql改为1
 
